@@ -1,0 +1,24 @@
+# Microchip Studio / Atmel Studio build outputs
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+*.srec
+*.usersignatures
+*.sym
+*.atsuo
+.vs/
+
+# VS Code / Editor files
+.vscode/
+*.swp
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db
