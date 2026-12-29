@@ -1,16 +1,17 @@
-
 #ifndef STD_TYPES_H
 #define STD_TYPES_H
 
-typedef unsigned char       u8;
-typedef unsigned short int  u16;
-typedef unsigned long int   u32;
+#include <stdint.h>
 
-typedef signed char         s8;
-typedef signed short int    s16;
-typedef signed long int     s32;
+typedef uint8_t   u8;
+typedef uint16_t  u16;
+typedef uint32_t  u32;
 
-typedef float               f32;
-typedef double              f64;
+typedef int8_t    s8;
+typedef int16_t   s16;
+typedef int32_t   s32;
+
+typedef float     f32;
+typedef double    f64;   
 
 #endif
