@@ -23,3 +23,7 @@ Release/
 .DS_Store
 Thumbs.db
 *.exe
+
+# Protus
+*.pdsbak
+*.workspace
