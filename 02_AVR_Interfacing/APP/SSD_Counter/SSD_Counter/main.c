@@ -12,7 +12,7 @@ int main(void)
     uint8_t count = 0;
 
     for (;;) {
-        for (uint8_t i = 0; i < 50; i++) SSD_Refresh(count); /* about 0.5 s */
+        for (uint8_t i = 0; i < 50; i++) SSD_Refresh(count); 
         count = (uint8_t)((count + 1) % 100);
     }
 }
