@@ -17,9 +17,9 @@ static const uint8_t digits[10] =
 static void show_digit(DIO_Pin_t enable, uint8_t digit)
 {
     DIO_SetPortValue(SSD_DATA_PORT, digits[digit]);
-    DIO_SetPinValue(SSD_EN_PORT, enable, DIO_HIGH);
+    DIO_SetPinValue(SSD_EN_PORT, enable, DIO_LOW);
     _delay_ms(5);
-    DIO_SetPinValue(SSD_EN_PORT, enable, DIO_LOW); /* off before the next pattern: no ghosting */
+    DIO_SetPinValue(SSD_EN_PORT, enable, DIO_HIGH); 
 }
 
 void SSD_Init(void)
@@ -27,6 +27,8 @@ void SSD_Init(void)
     DIO_SetPortDirection(SSD_DATA_PORT, 0x7F);
     DIO_SetPinDirection(SSD_EN_PORT, SSD_EN_TENS, DIO_OUTPUT);
     DIO_SetPinDirection(SSD_EN_PORT, SSD_EN_UNITS, DIO_OUTPUT);
+	DIO_SetPinValue(SSD_EN_PORT, SSD_EN_TENS, DIO_HIGH);
+	DIO_SetPinValue(SSD_EN_PORT, SSD_EN_UNITS, DIO_HIGH);
 }
 
 void SSD_Refresh(uint8_t number)
